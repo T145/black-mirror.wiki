@@ -1,6 +1,4 @@
-## 📦 Big Data
-
-> These are typically used by other blacklist projects
+> <📦> These are typically used by other blacklist projects
 
 List Name | URL
 --- | --- |
