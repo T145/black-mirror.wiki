@@ -1,6 +1,4 @@
-## 🌐 IP Block Providers
-
-> Simply provide ip blocks for entire geographic regions (not used by The Blacklist)
+> <🌐> Simply provide IP blocks for entire geographic regions (not used by The Blacklist)
 
 *   [openportstats](http://www.openportstats.com/)
 *   [ipdeny](https://www.ipdeny.com/ipblocks/)
