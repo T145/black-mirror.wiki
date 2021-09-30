@@ -1,3 +1,9 @@
+# The Fast
+https://fossies.org/linux/parallel/src/parsort
+https://unix.stackexchange.com/questions/579251/how-to-use-parallel-to-speed-up-sort-for-big-files-fitting-in-ram#579252
+https://askubuntu.com/questions/1006377/check-the-max-allowed-threads-count-for-sure#1006384
+https://stackoverflow.com/questions/9066609/fastest-possible-grep
+
 function join_on_period { local IFS='.'; shift; echo "$*"; }
 
 https://www.eff.org/files/effdntlist.txt
