@@ -5,9 +5,9 @@
   "_notes": "string",
   "_homepage": "string",
   "list": "black|white",
-  "format": "tar|7z|zip|gz|text",
+  "content": "tar|7z|zip|gz|text",
   "filters": [
-    "raw|adblock|unique_filter_id|etc"
+    { "raw|adblock|unique_filter_id|etc": "domain|ipv4|ipv6" }
   ],
   "mirrors": "string[]",
   "variants": "string[]",
