@@ -9,6 +9,9 @@
   "filters": [
     { "raw|adblock|unique_filter_id|etc": "domain|ipv4|ipv6" }
   ],
+  "checksums": [
+    { "sha256|md5|etc": "<hash>" }
+  ],
   "mirrors": "string[]",
   "variants": "string[]",
   "scan": "boolean"
