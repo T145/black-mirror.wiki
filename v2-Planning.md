@@ -20,3 +20,6 @@
 
 # Functionality
 When an aria2 download completes, leverage the download-complete [web hook](https://aria2.github.io/manual/en/html/aria2c.html#event-hook) to immediately process the file, effectively making most file operations parallel. Order does not matter since everything is sorted at the end.
+
+# Utils
+Restrict utility usage to `mawk` and `miller` as much as possible.
