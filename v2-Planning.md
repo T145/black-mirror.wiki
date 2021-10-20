@@ -23,3 +23,5 @@ When an aria2 download completes, leverage the download-complete [web hook](http
 
 # Utils
 Restrict utility usage to `mawk` and `miller` as much as possible.
+
+Use a short Nim program leveraging [`nimarchive`](https://github.com/genotrance/nimarchive) to quickly handle all archives.
