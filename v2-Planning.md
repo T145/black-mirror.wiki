@@ -5,10 +5,8 @@
   "_notes": "string",
   "_homepage": "string",
   "list": "black|white",
-  "content": "tar|7z|zip|gz|text",
-  "filters": {
-    "raw|adblock|unique_filter_id|etc": "domain|ipv4|ipv6"
-  },
+  "content": "archive|text",
+  "formats": [ "domain|ipv4|ipv4_cidr|ipv6" ]
   "checksums": {
     "sha256|md5|etc": "<hash>"
   },
@@ -18,10 +16,5 @@
 }
 ```
 
-# Functionality
-When an aria2 download completes, leverage the download-complete [web hook](https://aria2.github.io/manual/en/html/aria2c.html#event-hook) to immediately process the file, effectively making most file operations parallel. Order does not matter since everything is sorted at the end.
-
-# Utils
-Restrict utility usage to `mawk` and `miller` as much as possible.
-
-Use a short Nim program leveraging [`nimarchive`](https://github.com/genotrance/nimarchive) to quickly handle all archives.
+# Function
+Use `grepip` to get IPv4s and IPv6s, `grepcidr` to whitelist CIDR ranges and IPs, and `grep -Po '.*?//\K.*?(?=/)'` to match domains.
