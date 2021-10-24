@@ -5,8 +5,12 @@
   "_notes": "string",
   "_homepage": "string",
   "list": "black|white",
-  "content": "archive|text",
-  "formats": [ "domain|ipv4|ipv4_cidr|ipv6" ]
+  "contents": {
+    "tarball|gzip|7z|zip|text": "filter"
+  },
+  "formats": {
+    "domain|ipv4|ipv4_cidr|ipv6": "filter"
+  },
   "checksums": {
     "sha256|md5|etc": "<hash>"
   },
