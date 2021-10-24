@@ -5,7 +5,7 @@
   "_notes": "string",
   "_homepage": "string",
   "list": "black|white",
-  "contents": {
+  "content": {
     "tarball|gzip|7z|zip|text": "filter"
   },
   "formats": {
