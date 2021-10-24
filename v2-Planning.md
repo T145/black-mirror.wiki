@@ -6,11 +6,15 @@
   "_homepage": "string",
   "list": "black|white",
   "content": {
-    "tarball|gzip|7z|zip|text": "filter"
+    "filter": "designation",
+    "type": "tarball|gzip|7z|zip|text"
   },
-  "formats": {
-    "domain|ipv4|ipv4_cidr|ipv6": "filter"
-  },
+  "formats": [
+    {
+      "filter": "designation",
+      "type": "domain|ipv4|ipv4_cidr|ipv6"
+    }
+  ],
   "checksums": {
     "sha256|md5|etc": "<hash>"
   },
