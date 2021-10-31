@@ -24,5 +24,8 @@
 }
 ```
 
+- `subdomain` is a new format that will output to the `domain` list but will include subdomains.
+  - `domain` will only output a domain name and TLD and not subdomains (i.e. `example.com` and not `www.example.com`).
+
 # Function
 Use `grepip` to get IPv4s and IPv6s, `grepcidr` to whitelist CIDR ranges and IPs, and `grep -Po '.*?//\K.*?(?=/)'` to match domains.
