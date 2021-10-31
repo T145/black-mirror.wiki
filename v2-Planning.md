@@ -12,7 +12,7 @@
   "formats": [
     {
       "filter": "designation",
-      "type": "domain|ipv4|ipv4_cidr|ipv6"
+      "type": "subdomain|domain|ipv4|ipv4_cidr|ipv6"
     }
   ],
   "checksums": {
