@@ -19,7 +19,9 @@
     "sha256|md5|etc": "<hash>"
   },
   "mirrors": "string[]",
-  "variants": "string[]",
+  "variants": {
+    "pihole": "URL"
+  },
   "scan": "boolean"
 }
 ```
