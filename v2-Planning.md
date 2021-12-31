@@ -4,7 +4,7 @@
   "_desc": "string",
   "_notes": "string",
   "_homepage": "string",
-  "usage": "black|white",
+  "method": "block|allow",
   "content": {
     "filter": "designation",
     "type": "tarball|gzip|7z|zip|text"
