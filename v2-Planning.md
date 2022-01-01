@@ -9,7 +9,7 @@
     "filter": "designation",
     "type": "tarball|gzip|7z|zip|text"
   },
-  "filters": [
+  "formats": [
     {
       "filter": "designation",
       "format": "subdomain|domain|ipv4|ipv4_cidr|ipv6"
