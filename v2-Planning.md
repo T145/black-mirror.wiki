@@ -9,10 +9,10 @@
     "filter": "designation",
     "type": "tarball|gzip|7z|zip|text"
   },
-  "formats": [
+  "filters": [
     {
       "filter": "designation",
-      "type": "subdomain|domain|ipv4|ipv4_cidr|ipv6"
+      "format": "subdomain|domain|ipv4|ipv4_cidr|ipv6"
     }
   ],
   "checksums": {
