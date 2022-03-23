@@ -1,1 +1,1 @@
-Welcome to the the-blacklist wiki!
+Welcome to the BlackMirror wiki!
